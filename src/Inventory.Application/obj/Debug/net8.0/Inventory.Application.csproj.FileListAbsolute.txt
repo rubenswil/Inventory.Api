@@ -1,0 +1,17 @@
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Application.deps.json
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Application.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Application.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Domain.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Infrastructure.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\bin\Debug\net8.0\Inventory.Infrastructure.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.csproj.AssemblyReference.cache
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.AssemblyInfoInputs.cache
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.AssemblyInfo.cs
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.csproj.CoreCompileInputs.cache
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventor.1DAC6D85.Up2Date
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\refint\Inventory.Application.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\Inventory.Application.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Application\obj\Debug\net8.0\ref\Inventory.Application.dll

@@ -1,0 +1,14 @@
+{
+  "profiles": {
+    "Inventory.Api": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:59206;http://localhost:59207"
+    }
+  }
+}

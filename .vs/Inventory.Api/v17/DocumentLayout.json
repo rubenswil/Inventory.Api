@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|solutionrelative:src\\inventory.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2317EB74-D292-3A59-10C8-C027EBA44C98}|src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.infrastructure\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2317EB74-D292-3A59-10C8-C027EBA44C98}|src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj|solutionrelative:src\\inventory.infrastructure\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|solutionrelative:src\\inventory.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|solutionrelative:src\\inventory.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71A6BCC-E182-823C-EEA6-45BCF4E52CB3}|tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\tests\\inventory.application.tests\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71A6BCC-E182-823C-EEA6-45BCF4E52CB3}|tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj|solutionrelative:tests\\inventory.application.tests\\productservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE4F3562-4DAE-8095-E64F-737D0B220974}|src\\Inventory.Api\\Inventory.Api.csproj|solutionrelative:src\\inventory.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200D2EF9-B318-6389-73D2-1A62896F9BC7}|src\\Inventory.Application\\Inventory.Application.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200D2EF9-B318-6389-73D2-1A62896F9BC7}|src\\Inventory.Application\\Inventory.Application.csproj|solutionrelative:src\\inventory.application\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2317EB74-D292-3A59-10C8-C027EBA44C98}|src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2317EB74-D292-3A59-10C8-C027EBA44C98}|src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj|solutionrelative:src\\inventory.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200D2EF9-B318-6389-73D2-1A62896F9BC7}|src\\Inventory.Application\\Inventory.Application.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.application\\services\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200D2EF9-B318-6389-73D2-1A62896F9BC7}|src\\Inventory.Application\\Inventory.Application.csproj|solutionrelative:src\\inventory.application\\services\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2317EB74-D292-3A59-10C8-C027EBA44C98}|src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.infrastructure\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2317EB74-D292-3A59-10C8-C027EBA44C98}|src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj|solutionrelative:src\\inventory.infrastructure\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71A6BCC-E182-823C-EEA6-45BCF4E52CB3}|tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\tests\\inventory.application.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71A6BCC-E182-823C-EEA6-45BCF4E52CB3}|tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj|solutionrelative:tests\\inventory.application.tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{200D2EF9-B318-6389-73D2-1A62896F9BC7}|src\\Inventory.Application\\Inventory.Application.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\src\\inventory.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{200D2EF9-B318-6389-73D2-1A62896F9BC7}|src\\Inventory.Application\\Inventory.Application.csproj|solutionrelative:src\\inventory.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71A6BCC-E182-823C-EEA6-45BCF4E52CB3}|tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj|d:\\codigo\\basecode\\inventorysolution_v2\\tests\\inventory.application.tests\\inventoryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71A6BCC-E182-823C-EEA6-45BCF4E52CB3}|tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj|solutionrelative:tests\\inventory.application.tests\\inventoryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Api\\Program.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\Program.cs",
+              "RelativeToolTip": "src\\Inventory.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:00:07.319Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Inventory.Api\\appsettings.json",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\appsettings.json",
+              "RelativeToolTip": "src\\Inventory.Api\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T20:09:08.524Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Api\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\Inventory.Api\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:25:12.298Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Application\\Services\\ProductService.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Services\\ProductService.cs",
+              "RelativeToolTip": "src\\Inventory.Application\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T13:26:16.788Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\Inventory.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T14:25:57.043Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Application\\Services\\AuthService.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "src\\Inventory.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:10:17.476Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "src\\Inventory.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:34:07.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryDbContext.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\InventoryDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Infrastructure\\InventoryDbContext.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\InventoryDbContext.cs",
+              "RelativeToolTip": "src\\Inventory.Infrastructure\\InventoryDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:32:16.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductServiceTests.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\ProductServiceTests.cs",
+              "RelativeDocumentMoniker": "tests\\Inventory.Application.Tests\\ProductServiceTests.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\ProductServiceTests.cs",
+              "RelativeToolTip": "tests\\Inventory.Application.Tests\\ProductServiceTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:48:09.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Services\\InventoryService.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Application\\Services\\InventoryService.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Services\\InventoryService.cs",
+              "RelativeToolTip": "src\\Inventory.Application\\Services\\InventoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T20:35:29.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "tests\\Inventory.Application.Tests\\AuthServiceTests.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\AuthServiceTests.cs",
+              "RelativeToolTip": "tests\\Inventory.Application.Tests\\AuthServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:04:01.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "src\\Inventory.Infrastructure\\Repositories\\IProductRepository.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "src\\Inventory.Infrastructure\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T17:15:19.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InventoryServiceTests.cs",
+              "DocumentMoniker": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\InventoryServiceTests.cs",
+              "RelativeDocumentMoniker": "tests\\Inventory.Application.Tests\\InventoryServiceTests.cs",
+              "ToolTip": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\InventoryServiceTests.cs",
+              "RelativeToolTip": "tests\\Inventory.Application.Tests\\InventoryServiceTests.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:52:09.917Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

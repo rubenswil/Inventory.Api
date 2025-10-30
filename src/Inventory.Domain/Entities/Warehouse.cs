@@ -1,0 +1,12 @@
+using System;
+using System.Collections.Generic;
+
+namespace Inventory.Domain.Entities;
+
+public class Warehouse
+{
+    public Guid Id { get; set; } = Guid.NewGuid();
+    public string Name { get; set; } = null!;
+    public string Location { get; set; } = null!;
+    public ICollection<InventoryItem> InventoryItems { get; set; } = new List<InventoryItem>();
+}

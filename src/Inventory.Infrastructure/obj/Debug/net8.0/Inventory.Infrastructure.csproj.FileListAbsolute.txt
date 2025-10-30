@@ -1,0 +1,15 @@
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Infrastructure.deps.json
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Infrastructure.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Infrastructure.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Domain.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\bin\Debug\net8.0\Inventory.Domain.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.csproj.AssemblyReference.cache
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.AssemblyInfoInputs.cache
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.AssemblyInfo.cs
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventor.89798F14.Up2Date
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\refint\Inventory.Infrastructure.dll
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\Inventory.Infrastructure.pdb
+D:\Codigo\BaseCode\InventorySolution_v2\src\Inventory.Infrastructure\obj\Debug\net8.0\ref\Inventory.Infrastructure.dll
