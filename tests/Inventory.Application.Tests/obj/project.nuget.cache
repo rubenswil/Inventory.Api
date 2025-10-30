@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "4uG5yXj41Q0=",
+  "dgSpecHash": "KsLxwVohWKw=",
   "success": true,
-  "projectFilePath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj",
+  "projectFilePath": "D:\\Codigo\\Repository\\Inventory.Api\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Home\\.nuget\\packages\\azure.core\\1.49.0\\azure.core.1.49.0.nupkg.sha512",
     "C:\\Users\\Home\\.nuget\\packages\\azure.identity\\1.17.0\\azure.identity.1.17.0.nupkg.sha512",

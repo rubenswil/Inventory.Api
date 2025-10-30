@@ -31,7 +31,7 @@ public class ProductServiceTests
         Assert.NotNull(captured);
         Assert.Equal(captured!.Id, result.Id);
         repoMock.Verify(r => r.AddAsync(It.IsAny<Product>()), Times.Once);
-        repoMock.Verify(r => r.SaveChangesAsync(), Times.Once);1, 
+        repoMock.Verify(r => r.SaveChangesAsync(), Times.Once); 
     }
 
     [Fact]

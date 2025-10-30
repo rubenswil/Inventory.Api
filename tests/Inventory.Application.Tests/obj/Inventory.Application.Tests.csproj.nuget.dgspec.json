@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj": {}
+    "D:\\Codigo\\Repository\\Inventory.Api\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj": {}
   },
   "projects": {
-    "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Inventory.Application.csproj": {
+    "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Application\\Inventory.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Inventory.Application.csproj",
+        "projectUniqueName": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Application\\Inventory.Application.csproj",
         "projectName": "Inventory.Application",
-        "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Inventory.Application.csproj",
+        "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Application\\Inventory.Application.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\obj\\",
+        "outputPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,11 +32,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
-                "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj"
+              "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
+                "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj"
               },
-              "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
-                "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj"
+              "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
+                "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj"
               }
             }
           }
@@ -86,14 +86,14 @@
         }
       }
     },
-    "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
+    "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj",
+        "projectUniqueName": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj",
         "projectName": "Inventory.Domain",
-        "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj",
+        "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\obj\\",
+        "outputPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -151,14 +151,14 @@
         }
       }
     },
-    "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
+    "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj",
+        "projectUniqueName": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj",
         "projectName": "Inventory.Infrastructure",
-        "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj",
+        "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\obj\\",
+        "outputPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -179,8 +179,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
-                "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj"
+              "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
+                "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj"
               }
             }
           }
@@ -250,14 +250,14 @@
         }
       }
     },
-    "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj": {
+    "D:\\Codigo\\Repository\\Inventory.Api\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj",
+        "projectUniqueName": "D:\\Codigo\\Repository\\Inventory.Api\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj",
         "projectName": "Inventory.Application.Tests",
-        "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj",
+        "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\tests\\Inventory.Application.Tests\\Inventory.Application.Tests.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\tests\\Inventory.Application.Tests\\obj\\",
+        "outputPath": "D:\\Codigo\\Repository\\Inventory.Api\\tests\\Inventory.Application.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -278,14 +278,14 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Inventory.Application.csproj": {
-                "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Application\\Inventory.Application.csproj"
+              "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Application\\Inventory.Application.csproj": {
+                "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Application\\Inventory.Application.csproj"
               },
-              "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
-                "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Domain\\Inventory.Domain.csproj"
+              "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj": {
+                "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Domain\\Inventory.Domain.csproj"
               },
-              "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
-                "projectPath": "D:\\Codigo\\BaseCode\\InventorySolution_v2\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj"
+              "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj": {
+                "projectPath": "D:\\Codigo\\Repository\\Inventory.Api\\src\\Inventory.Infrastructure\\Inventory.Infrastructure.csproj"
               }
             }
           }
